@@ -1,23 +1,23 @@
 class Openagentd < Formula
   desc "Local coding agent server and CLI"
   homepage "https://openagentd.dev"
-  version "3.66.0"
+  version "3.67.0"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/lthoangg/openagentd/releases/download/v3.66.0/openagentd-3.66.0-aarch64-apple-darwin.tar.gz"
-    sha256 "f364f2aa6f0ca70a9055d82002fd0a931a9aa5451251aabec949dd6e0cd69795"
+    url "https://github.com/lthoangg/openagentd/releases/download/v3.67.0/openagentd-3.67.0-aarch64-apple-darwin.tar.gz"
+    sha256 "bca1fb1d60d02b227be6fa87b8ab3f2154d92d9c2acbe94fd51b800cb101a679"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lthoangg/openagentd/releases/download/v3.66.0/openagentd-3.66.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a1fe820682f1a5d695d5ef553b466f16a218b39765d20e751be56f167a6f5bbd"
+      url "https://github.com/lthoangg/openagentd/releases/download/v3.67.0/openagentd-3.67.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "92db8deda8bc2ad7abbe5a4b091ae87c9fcd36af7f9d258fc4a2faf76c86ba8e"
     end
     on_intel do
-      url "https://github.com/lthoangg/openagentd/releases/download/v3.66.0/openagentd-3.66.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b99184ffdebdadfa33e77453a0f9ec5ca8ee2fe4584b944e1e173e463b47c28c"
+      url "https://github.com/lthoangg/openagentd/releases/download/v3.67.0/openagentd-3.67.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "01e0a85b9b0b2b6e0a1bb495892e251ed68d0824f0ce8f8ee09b0bbb04a42fcd"
     end
   end
 
