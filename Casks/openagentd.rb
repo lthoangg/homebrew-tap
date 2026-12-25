@@ -1,8 +1,8 @@
 cask "openagentd" do
-  version "4.6.0"
-  sha256 "5878b84716b1994b354b49d52c39a206a9859dd08e6e164ef6953cf8975bf688"
+  version "4.7.0"
+  sha256 "22474ea3f9737050962788f5d3d05ea6ddf456da1d2eef6ecbb598fe718287d0"
 
-  url "https://github.com/lthoangg/openagentd/releases/download/v4.6.0/OpenAgentd_4.6.0_aarch64.dmg"
+  url "https://github.com/lthoangg/openagentd/releases/download/v4.7.0/OpenAgentd_4.7.0_aarch64.dmg"
   name "OpenAgentd"
   desc "Desktop app for a local coding agent you can watch work"
   homepage "https://openagentd.dev"
